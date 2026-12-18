@@ -9,7 +9,7 @@
 An independent project studio for exploring ideas and building digital products.
 
 <a href="https://evoa.one"><img src="https://img.shields.io/badge/Website-evoa.one-2563eb?style=for-the-badge" alt="Website: evoa.one"></a>
-<a href="#-projects"><img src="https://img.shields.io/badge/Live%20projects-11-16a34a?style=for-the-badge" alt="Live projects: 11"></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/Live%20projects-12-16a34a?style=for-the-badge" alt="Live projects: 12"></a>
 <img src="https://img.shields.io/badge/Languages-up%20to%2015-7c3aed?style=for-the-badge" alt="Languages: up to 15">
 
 <br>
@@ -107,6 +107,15 @@ An independent project studio for exploring ideas and building digital products.
       <p><sub>🇺🇸&nbsp;EN &middot; 🇰🇷&nbsp;KO</sub></p>
       <p><a href="https://stitchcanvas.evoa.one/">Visit StitchCanvas</a></p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔑 <a href="https://code.evoa.one/muse">Muse</a></h3>
+      <p>Find, copy, and submit Muse referral codes.</p>
+      <p><sub>🇰🇷&nbsp;KO</sub></p>
+      <p><a href="https://code.evoa.one/muse"><img src="https://img.shields.io/badge/Visit-code.evoa.one-0f766e?style=flat-square" alt="Visit code.evoa.one"></a></p>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
