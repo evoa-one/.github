@@ -111,8 +111,8 @@ An independent project studio for exploring ideas and building digital products.
   <tr>
     <td width="50%" valign="top">
       <h3>🔑 <a href="https://code.evoa.one/muse">Muse</a></h3>
-      <p>Find, copy, and submit Muse referral codes.</p>
-      <p><sub>🇰🇷&nbsp;KO</sub></p>
+      <p>Find, copy, and submit referral codes for Naver Bird, KREAM and Pickle.</p>
+      <p><sub>🇺🇸&nbsp;EN &middot; 🇰🇷&nbsp;KO &middot; 🇯🇵&nbsp;JA &middot; 🇩🇪&nbsp;DE &middot; 🇫🇷&nbsp;FR &middot; 🇪🇸&nbsp;ES &middot; 🇧🇷&nbsp;PT-BR &middot; 🇮🇹&nbsp;IT &middot; 🇳🇱&nbsp;NL</sub></p>
       <p><a href="https://code.evoa.one/muse"><img src="https://img.shields.io/badge/Visit-code.evoa.one-0f766e?style=flat-square" alt="Visit code.evoa.one"></a></p>
     </td>
     <td width="50%" valign="top"></td>
